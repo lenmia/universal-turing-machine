@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1770728487 source:c:\users\jelen\desktop\study\2 semestras\kompiuteriø architektûra\sd1\masina\turing\main.cpp
+	<iostream>
+	<fstream>
+	<vector>
+	<string>
+	<conio.h>
+
